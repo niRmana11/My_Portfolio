@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom';
-
 export default function Footer() {
   return (
     <footer className="w-full mt-auto py-6 text-center text-gray-300">

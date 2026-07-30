@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-[url('/assets/bg/landing-bg.jpg')] bg-cover bg-center flex items-center justify-center text-white relative">
+    <div className="min-h-screen bg-[url('/assets/img/LandingPageBackground.png')] bg-cover bg-center flex items-center justify-center text-white relative">
       {/* Overlay to dim the background if there was one in legacy css */}
       <div className="absolute inset-0 bg-black/60"></div>
       
