@@ -1,116 +1,62 @@
-import { Link } from "react-router-dom";
+import { Link } from 'react-router-dom';
+import '../css/homeStyle.css';
 
 export default function Home() {
   return (
-    <div className="flex-1 flex flex-col items-center pt-16">
-      <header className="text-center mb-16 px-4">
-        <h1 className="text-4xl md:text-5xl font-bold mb-4 text-transparent bg-clip-text bg-linear-to-r from-orange-400 to-yellow-300 drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]">
-          Welcome to My Magical Realm
-        </h1>
-        <p className="text-xl text-gray-300 italic">Coding is my magic spell</p>
+    <div className="page-wrapper home-wrapper">
+      <header className="header">
+        <h1>Welcome to My Magical Realm</h1>
+        <p className="tagline">Coding is my magic spell</p>
       </header>
 
-      <main className="flex-1 w-full max-w-4xl px-4 pb-16">
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 justify-items-center">
-          {/* Icons to be ported */}
-          <Link
-            to="/projects"
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/book.png"
-                alt="Projects"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="text-lg font-bold text-gray-300 group-hover:text-orange-400">
-              Projects
-            </span>
+      <main className="hero">
+        <div className="icon-container">
+          <Link to="/projects" className="icon-link floating icon-project">
+            <img src="/assets/icons/book.png" alt="Projects" />
+            <span className="label">Projects</span>
           </Link>
 
-          <Link
-            to="/about"
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/wizard.png"
-                alt="About Me"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="text-lg font-bold text-gray-300 group-hover:text-orange-400">
-              About me
-            </span>
+          <Link to="/about" className="icon-link floating icon-about">
+            <img src="/assets/icons/wizard.png" alt="About Me" />
+            <span className="label">About me</span>
           </Link>
 
           <a
             href="/assets/cv/Nirmana-Herath-CV.pdf"
             download
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
+            className="icon-link floating icon-resume"
           >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/letter.png"
-                alt="Resume"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="text-lg font-bold text-gray-300 group-hover:text-orange-400">
-              My Resume
-            </span>
+            <img src="/assets/icons/letter.png" alt="Resume" />
+            <span className="label">My Resume</span>
           </a>
 
-          <Link
-            to="/skills"
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/potion.png"
-                alt="Skills"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="text-lg font-bold text-gray-300 group-hover:text-orange-400">
-              Skills
-            </span>
+          <Link to="/skills" className="icon-link floating icon-skills">
+            <img src="/assets/icons/potion.png" alt="Skills" />
+            <span className="label">Skills</span>
           </Link>
 
-          <Link
-            to="/contact"
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/magic-ball.png"
-                alt="Contact"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="text-lg font-bold text-gray-300 group-hover:text-orange-400">
-              Contact Me
-            </span>
+          <Link to="/contact" className="icon-link floating icon-contact">
+            <img src="/assets/icons/magic-ball.png" alt="Contact" />
+            <span className="label">Contact Me</span>
           </Link>
 
-          <Link
-            to="/cloud"
-            className="group flex flex-col items-center hover:-translate-y-2 transition-transform duration-300"
-          >
-            <div className="w-24 h-24 mb-4 rounded-full bg-gray-800/50 p-4 border border-orange-500/30 group-hover:border-orange-500 group-hover:shadow-[0_0_20px_rgba(255,119,0,0.4)] transition-all">
-              <img
-                src="/assets/icons/easter-egg.png"
-                alt="Cloud"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <span className="font-bold text-gray-300 group-hover:text-orange-400 opacity-50 text-sm">
-              (Easter Egg)
-            </span>
+          <Link to="/cloud" className="icon-link floating icon-cloud easter-egg">
+            <img src="/assets/icons/easter-egg.png" alt="Cloud" />
           </Link>
         </div>
       </main>
+
+      <footer className="footer">
+        <div className="social-links">
+          <a href="https://github.com/niRmana11" target="_blank" rel="noreferrer" className="social-btn github">
+            <i className="fab fa-github" style={{ color: '#ff7700' }}></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/nirmana-herath-459248292/" target="_blank" rel="noreferrer" className="social-btn linkedin">
+            <i className="fab fa-linkedin-in" style={{ color: '#ff7700' }}></i> LinkedIn
+          </a>
+        </div>
+        <p>🌙 Crafted under the moonlight © 2025</p>
+      </footer>
     </div>
   );
 }

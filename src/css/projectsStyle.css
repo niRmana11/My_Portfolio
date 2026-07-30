@@ -1,0 +1,392 @@
+/* ===== Global & Body ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page-wrapper {
+  height: 100%;
+  font-family: "Comic Sans MS", "Comic Neue", cursive, sans-serif;
+  background-color: #0d011b;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ===== Header ===== */
+.header {
+  position: relative;
+  text-align: center;
+  padding: 20px 0 10px;
+  color: #ffe8ff;
+  text-shadow: 0 0 10px #ff00cc, 0 0 30px #9900ff;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.home-icon {
+  position: absolute; /* instead of fixed */
+  top: 20px;
+  left: 20px;
+  font-size: 10px;
+  color: #f8e287;
+  text-decoration: none;
+  z-index: 100;
+  transition: transform 0.3s ease;
+}
+
+.home-icon img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s ease;
+}
+
+.home-icon:hover img {
+  transform: scale(1.2);
+  color: #ffd700;
+}
+
+.label {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #ffd700;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.home-icon:hover .label {
+  opacity: 1;
+}
+
+/* ===== Projects Container ===== */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(160px, 1fr));
+  gap: 2rem;
+  padding: 1.5rem;
+  max-width: 80%;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+/* ===== Project Cards ===== */
+.project-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-left: 5px solid #9900ff;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: left;
+  box-shadow: 0 0 15px rgba(150, 0, 255, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.6);
+}
+
+.project-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.project-info h3 {
+  font-size: 1rem;
+  color: #ffd700;
+  margin: 0.5rem 0;
+}
+
+.project-info p {
+  font-size: 0.9rem;
+  color: #d5d0fd;
+}
+
+/* ===== Read More Button ===== */
+.read-more-btn {
+  margin-top: 0.8rem;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: #ff00cc;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background: #9900ff;
+  box-shadow: 0 0 10px #ff00cc;
+}
+
+/* ===== Modal ===== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 6rem 5rem;
+}
+
+/* ===== Modal Content ===== */
+.modal-content {
+  position: absolute;
+  background: #1a002f;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+/* ===== Close Button ===== */
+.close-btn {
+  position: absolute;
+  top: 0px;
+  right: 15px;
+  font-size: 3rem;
+  color: #ffd700;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #ff00cc;
+}
+
+/* ===== Modal Swiper ===== */
+.modal-swiper {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.modal-swiper img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.3);
+}
+
+/* ===== Modal Description ===== */
+.modal-description {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modal-description h2 {
+  font-size: 2rem;
+  color: #ffd700;
+}
+
+.modal-description p {
+  font-size: 1.2rem;
+  color: #d5d0fd;
+}
+
+.modal-description ul {
+  padding-left: 1.2rem;
+  margin: 0.3rem 0;
+}
+
+.modal-description ul li {
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+/* ===== Swiper Buttons ===== */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ff00cc;
+  width: 35px;
+  height: 35px;
+}
+
+#modal-tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px; /* spacing between pills */
+  margin-top: 0.5rem;
+  justify-content: center;
+}
+
+/* Tech pills */
+#modal-tech-stack span {
+  background-color: rgba(123, 0, 255, 0.25);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  color: #d5d0fd;
+  margin: 2px;
+}
+/* GitHub button */
+#modal-github-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem auto; /* centers button horizontally */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 10px 18px;
+  border-radius: 8px;
+  width: fit-content;
+  background-color: #24292f; /* GitHub black */
+  border: 1px solid #ffd700;
+  gap: 8px; /* space between icon and text */
+}
+
+#modal-github-btn:hover {
+  background: #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+.feature-category {
+  margin-top: 0.5rem;
+  margin-bottom: 0.2rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.modal-description ul ul {
+  margin-left: 1.2rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px 0 5px 0;
+  background: rgba(10, 0, 30, 0.8);
+  color: #ccc;
+  font-size: 0.8rem;
+}
+
+.footer p {
+  margin-bottom: 0;
+}
+
+.social-links {
+  margin-bottom: 12px;
+}
+
+.social-btn {
+  display: inline-block;
+  margin: 0 12px;
+  color: #ffa500;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 6px 12px;
+  border: 1px solid #ffa500;
+  border-radius: 8px;
+}
+
+.social-btn:hover {
+  background: #fbd080;
+
+  color: #000;
+  box-shadow: 0 0 10px #ffa500;
+}
+
+.project-card .swiper-slide img {
+  transition: transform 0.3s ease;
+}
+
+.project-card .swiper-slide img:hover {
+  transform: scale(1.03);
+}
+
+@media (max-width: 900px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1rem;
+    max-width: 95%;
+  }
+}
+
+@media (max-width: 500px) {
+  .project-card img {
+    height: 200px; /* smaller image height for mobile */
+  }
+
+  .project-info h3 {
+    font-size: 0.9rem;
+  }
+
+  .project-info p {
+    font-size: 0.8rem;
+  }
+
+  .read-more-btn {
+    font-size: 0.8rem;
+    padding: 0.4rem 1rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .modal {
+    padding: 3rem 1.5rem;
+  }
+
+  .modal-content {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .modal-content {
+    padding: 1rem;
+  }
+
+  .modal-description h2 {
+    font-size: 1.5rem;
+  }
+
+  .modal-description p {
+    font-size: 1rem;
+  }
+
+  .modal-description ul li {
+    font-size: 0.9rem;
+  }
+
+  #modal-tech-stack span {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
