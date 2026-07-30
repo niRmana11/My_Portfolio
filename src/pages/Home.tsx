@@ -3,13 +3,13 @@ import '../css/homeStyle.css';
 
 export default function Home() {
   return (
-    <div className="page-wrapper home-wrapper">
+    <div className="home-wrapper">
       <header className="header">
         <h1>Welcome to My Magical Realm</h1>
         <p className="tagline">Coding is my magic spell</p>
       </header>
 
-      <main className="hero">
+      <main className="home-hero">
         <div className="icon-container">
           <Link to="/projects" className="icon-link floating icon-project">
             <img src="/assets/icons/book.png" alt="Projects" />

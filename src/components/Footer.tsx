@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="w-full mt-auto py-6 text-center text-gray-300">
+    <footer className="w-full mt-auto text-center text-gray-300">
       <div className="flex justify-center gap-6 mb-4">
         <a
           href="https://github.com/niRmana11"
