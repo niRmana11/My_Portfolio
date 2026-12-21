@@ -1,28 +1,45 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nirmana's Portfolio</title>
-    <!-- Your CSS -->
-    <link rel="stylesheet" href="css/indexStyle.css" />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap"
-      rel="stylesheet"
+    <title>Nirmana Herath | Python AI Engineer &amp; Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nirmana Herath, a Software Engineering graduate and former Sri Lanka Telecom SE Intern focused on Python AI Engineering, Full-Stack Systems, and Interactive Worlds."
     />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Nirmana Herath | Python AI Engineer &amp; Software Developer"
+    />
+    <meta
+      property="og:description"
+      content="Explore the Magical Realm of Nirmana Herath: Python AI projects, Sri Lanka Telecom internship experience, full-stack engineering, and cloud certifications."
+    />
+    <meta property="og:image" content="./assets/img/homeBackground.webp" />
+    <meta name="theme-color" content="#0a0618" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Preload critical hero background -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap"
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="./assets/img/homeBackground.webp"
+      fetchpriority="high"
+    />
+
+    <!-- Preconnect & optimized font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body>
-    <div class="hero">
-      <div class="overlay">
-        <h1 class="hero-title"><span>Nirmana</span> Herath</h1>
-        <p class="hero-subtitle">Code. Conquer. Create.</p>
-        <a href="home.html" class="enter-btn">Enter the Realm</a>
-      </div>
-    </div>
+  <body class="bg-[#0a0618] text-slate-100 antialiased selection:bg-amber-400/30 selection:text-amber-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

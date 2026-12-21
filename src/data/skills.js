@@ -1,0 +1,45 @@
+export const skillCategories = [
+  {
+    id: "ai-python",
+    title: "AI & Python Engineering",
+    subtitle: "Primary Focus",
+    accent: "cyan",
+    featured: true,
+    skills: [
+      "Python",
+      "Artificial Intelligence (AI)",
+      "REST APIs",
+      "Data Structures & Algorithms",
+      "PyCharm",
+      "Prompt & Agent Workflows",
+    ],
+  },
+  {
+    id: "languages",
+    title: "Programming Languages",
+    subtitle: "Core Spells",
+    accent: "violet",
+    skills: ["Python", "Java", "JavaScript (ES6+)", "C++", "C", "Kotlin", "PHP"],
+  },
+  {
+    id: "frameworks",
+    title: "Frameworks & Libraries",
+    subtitle: "Arcane Toolkits",
+    accent: "gold",
+    skills: ["Spring Boot", "React.js", "Node.js", "Express.js", "Tailwind CSS", "Bootstrap", "Android SDK"],
+  },
+  {
+    id: "cloud-devops",
+    title: "Cloud, DevOps & Databases",
+    subtitle: "Realm Infrastructure",
+    accent: "emerald",
+    skills: ["AWS (EC2, S3)", "Git & GitHub", "CI/CD", "Agile / Jira", "MySQL", "MongoDB", "Firebase"],
+  },
+  {
+    id: "gamedev-tools",
+    title: "Game Dev & Builder Tools",
+    subtitle: "Side Quest & Craft",
+    accent: "amber",
+    skills: ["Unity", "Figma", "VS Code", "IntelliJ IDEA", "Postman", "MySQL Workbench", "Android Studio"],
+  },
+];
